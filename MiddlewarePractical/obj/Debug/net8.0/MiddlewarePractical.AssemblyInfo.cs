@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiddlewarePractical")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd686799d8024ece44de37c06675b189a6e794de")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiddlewarePractical")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiddlewarePractical")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -26,3 +26,4 @@ C:\Users\hankh\Desktop\MiddlewareSeries\MiddlewarePractical\obj\Debug\net8.0\ref
 C:\Users\hankh\Desktop\MiddlewareSeries\MiddlewarePractical\obj\Debug\net8.0\MiddlewarePractical.pdb
 C:\Users\hankh\Desktop\MiddlewareSeries\MiddlewarePractical\obj\Debug\net8.0\MiddlewarePractical.genruntimeconfig.cache
 C:\Users\hankh\Desktop\MiddlewareSeries\MiddlewarePractical\obj\Debug\net8.0\ref\MiddlewarePractical.dll
+C:\Users\hankh\Desktop\MiddlewareSeries\MiddlewarePractical\obj\Debug\net8.0\MiddlewarePractical.sourcelink.json
