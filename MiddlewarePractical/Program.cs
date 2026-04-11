@@ -1,3 +1,5 @@
+using MiddlewarePractical;
+
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
@@ -22,11 +24,22 @@ app.Use(async (context, next) =>
 {
     await context.Response.WriteAsync("中間層1<br>");
     await next(context);
+    // Server回傳Response時執行下方邏輯
+    await context.Response.WriteAsync("中間層1後續邏輯<br>");
 });
 
 app.Use(async (context, next) =>
 {
     await context.Response.WriteAsync("中間層2<br>");
+    await next(context);
+});
+
+// Use Custom Middleware
+app.UseMiddleware<CustomMiddleware>();
+
+app.Use(async (context, next) =>
+{
+    await context.Response.WriteAsync("中間層4<br>");
     await next(context);
 });
 
