@@ -1,10 +1,33 @@
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-//app.MapGet("/", () => "Hello World!");
-app.Run(async (context) =>
+// 解決繁體中文變成亂碼
+app.Use(async (context, next) =>
 {
-    await context.Response.WriteAsync("整個應用程式都會經過中間層");
+    context.Response.Headers["Content-Type"] = "text/html; charset=utf-8";
+    await next();
+});
+//app.MapGet("/", () => "Hello World!");
+
+// Custom Middleware
+//app.Run(async (context) =>
+//{
+//    await context.Response.WriteAsync("整個應用程式都會經過中間層");
+//});
+
+// Multi-Middlewares
+//.Run()僅一參數, 故不執行下個中間層
+//.Use()使用第2個參數, 執行下個中間層
+app.Use(async (context, next) =>
+{
+    await context.Response.WriteAsync("中間層1<br>");
+    await next(context);
+});
+
+app.Use(async (context, next) =>
+{
+    await context.Response.WriteAsync("中間層2<br>");
+    await next(context);
 });
 
 app.Run();
